@@ -1,4 +1,4 @@
-Rapid Prioritization of Tumor Antigens from Immunopeptides
+Rapid Prioritization of Tumor Antigens from Immunopeptides!
 
 
 # Arguments
@@ -13,6 +13,21 @@ Rapid Prioritization of Tumor Antigens from Immunopeptides
 | count    |  c    | primary, all        | type of countable reads                             | primary |     N     |
 | equal    |  e    | NA                  | I is equivalent to L (only available for scan mode) | NA      |     N     |
 | thread   |  @    | integer             | the number of threads                               | 4       |     N     |
+
+## Input
+A tab-separated value (TSV) format is allowed. This file should include a header.
+
+<b>Scan mode</b>
+| Peptide   | Any column 1  | Any column 2  | ... | Any column N  |
+| :-------- | :------------ | :------------ | :-- | :------------ |
+| AAIPPIVTK | Any content 1 | Any content 2 | ... | Any content N |
+| FPWQEHEA  | Any content 1 | Any content 2 | ... | Any content N |
+
+<b>Target mode</b>
+| Peptide   | Location      | Strand        | ... | Any column N  |
+| :-------- | :------------ | :------------ | :-- | :------------ |
+| AAIPPIVTK | Any content 1 | Any content 2 | ... | Any content N |
+| FPWQEHEA  | Any content 1 | Any content 2 | ... | Any content N |
 
 ## Mode
 
