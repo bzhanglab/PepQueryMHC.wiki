@@ -15,7 +15,7 @@ Rapid Prioritization of Tumor Antigens from Immunopeptides!
 | thread   |  @    | integer             | the number of threads                               | 4       |     N     |
 
 <b>Quick examples</b>
-> java -Xmx2G -jar bamscan.jar -i test_scan.tsv -b test.bam -o test_scan.scan -m scan -s peptide -e
+> java -Xmx2G -jar bamscan.jar -i test_scan.tsv -b test.bam -o test_scan.scan -m scan -s peptide -e <br>
 > java -Xmx2G -jar bamscan.jar -i test_target.tsv -b test.bam -o test_target.target -m target -s peptide
 
 ## Input
