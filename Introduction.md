@@ -16,5 +16,7 @@ Rapid Prioritization of Tumor Antigens from Immunopeptides
 
 ## Mode
 
-### Scan mode
+* Scan mode: It counts all reads matching the given sequences by traversing all reads and annotates their genomic information
+* Target mode: It counts all reads matching the given 3-tuple <Sequence, Location, Strand>. Target mode requires .bai in advance.
+
 
