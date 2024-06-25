@@ -14,6 +14,10 @@ Rapid Prioritization of Tumor Antigens from Immunopeptides!
 | equal    |  e    | NA                  | I is equivalent to L (only available for scan mode) | NA      |     N     |
 | thread   |  @    | integer             | the number of threads                               | 4       |     N     |
 
+<b>Quick examples</b>
+> java -Xmx2G -jar bamscan.jar -i test_scan.tsv -b test.bam -o test_scan.scan -m scan -s peptide -e
+> java -Xmx2G -jar bamscan.jar -i test_target.tsv -b test.bam -o test_target.target -m target -s peptide
+
 ## Input
 A tab-separated value (TSV) format is allowed. This file should include a header.
 
@@ -29,9 +33,13 @@ A tab-separated value (TSV) format is allowed. This file should include a header
 | AAIPPIVTK | Any content 1 | Any content 2 | ... | Any content N |
 | FPWQEHEA  | Any content 1 | Any content 2 | ... | Any content N |
 
-## Mode
+## Bam
+Bam file must be sorted by a genomic coordinate and indexed (.bai must exist in the same folder).
 
+## Mode
 * Scan mode: It counts all reads matching the given sequences by traversing all reads and annotates their genomic information
 * Target mode: It counts all reads matching the given 3-tuple <Sequence, Location, Strand>. Target mode requires .bai in advance.
 
+## Equal
+The option is not necessary when you know exact sequences. If you identified peptide sequences from MS/MS spectra, we recommend to set this option. This is because there are chances that the sequences are ambiguous about I/L decision in MS/MS sequencing.
 
